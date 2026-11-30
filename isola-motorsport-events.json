@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-23T09:09:16+01:00",
+  "updated_at": "2026-11-30T14:20:28+01:00",
   "events": [
     {
       "id": "catania-etna-manual-2026-05-10",
@@ -124,39 +124,6 @@
       "status": "manual"
     },
     {
-      "id": "vincenza-ispica-endurance-4h-2026-11",
-      "marker": "Circuito Vincenza Ispica",
-      "title": "Endurance Series 4H",
-      "category": "kartodromo",
-      "location": "Ispica",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "source_url": "https://www.circuitovincenzaispica.it/event/endurance-series-4h-2/",
-      "status": "confirmed"
-    },
-    {
-      "id": "sole-luna-endurance-4h-2026-11",
-      "marker": "Circuito Internazionale Sole Luna",
-      "title": "Endurance 4H",
-      "category": "kartodromo",
-      "location": "Vittoria",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "source_url": "https://www.circuitosolelunavittoria.it/full_calendar/2026",
-      "status": "confirmed"
-    },
-    {
-      "id": "valle-templi-tumino-moto-2026-11",
-      "marker": "Autodromo Valle dei Templi",
-      "title": "Tumino Moto",
-      "category": "autodromo",
-      "location": "Racalmuto",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "source_url": "https://autodromovalledeitempli.com/events/tumino-moto-24/var/ri-4.l-L1/",
-      "status": "confirmed"
-    },
-    {
       "id": "rally-citta-corleone-2026",
       "marker": "Rally Città di Corleone",
       "title": "1° Rally Città di Corleone",
@@ -190,6 +157,28 @@
       "status": "confirmed"
     },
     {
+      "id": "sole-luna-ironman-2026-12-05",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Ironman",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "source_url": "https://www.circuitosolelunavittoria.it/full_calendar/2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "triscina-endurance-finale-2026",
+      "marker": "Circuito Internazionale di Triscina",
+      "title": "Finale Campionato Endurance SWS Rent Cup",
+      "category": "kartodromo",
+      "location": "Triscina",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "source_url": "https://www.circuitotriscina.com/Regolamento%20Endurance%202026.pdf",
+      "status": "confirmed"
+    },
+    {
       "id": "valle-templi-track-day-auto-2026-12",
       "marker": "Autodromo Valle dei Templi",
       "title": "Track Day Auto",
@@ -212,17 +201,6 @@
       "status": "confirmed"
     },
     {
-      "id": "triscina-sprint-finale-2026",
-      "marker": "Circuito Internazionale di Triscina",
-      "title": "Finale Campionato Sprint SWS Rent Cup",
-      "category": "kartodromo",
-      "location": "Triscina",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "source_url": "https://www.circuitotriscina.com/?1=calendario",
-      "status": "confirmed"
-    },
-    {
       "id": "valle-templi-time-attack-2026-12",
       "marker": "Autodromo Valle dei Templi",
       "title": "Time Attack 2026",
@@ -231,6 +209,17 @@
       "start_date": "2026-12-12",
       "end_date": "2026-12-13",
       "source_url": "https://autodromovalledeitempli.com/events/time-attack-2026/var/ri-6.l-L1/",
+      "status": "confirmed"
+    },
+    {
+      "id": "triscina-final-cup-karting-sicilia-2026",
+      "marker": "Circuito Internazionale di Triscina",
+      "title": "Final Cup Karting Sicilia 2026",
+      "category": "kartodromo",
+      "location": "Triscina",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "source_url": "https://www.circuitotriscina.com/?1=calendario",
       "status": "confirmed"
     },
     {
@@ -253,17 +242,6 @@
       "start_date": "2026-12-19",
       "end_date": "2026-12-20",
       "source_url": "https://www.instagram.com/autodromoconcordia/",
-      "status": "confirmed"
-    },
-    {
-      "id": "triscina-endurance-finale-2026",
-      "marker": "Circuito Internazionale di Triscina",
-      "title": "Finale Campionato Endurance SWS Rent Cup",
-      "category": "kartodromo",
-      "location": "Triscina",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "source_url": "https://www.circuitotriscina.com/?1=calendario",
       "status": "confirmed"
     },
     {
@@ -300,14 +278,14 @@
       "status": "confirmed"
     },
     {
-      "id": "sole-luna-ironman-2026-12-19",
-      "marker": "Circuito Internazionale Sole Luna",
-      "title": "Ironman",
+      "id": "triscina-sprint-finale-2026",
+      "marker": "Circuito Internazionale di Triscina",
+      "title": "Finale Campionato Sprint SWS Rent Cup",
       "category": "kartodromo",
-      "location": "Vittoria",
+      "location": "Triscina",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "source_url": "https://www.circuitosolelunavittoria.it/full_calendar/2026",
+      "source_url": "https://www.circuitotriscina.com/?1=home",
       "status": "confirmed"
     },
     {
@@ -319,17 +297,6 @@
       "start_date": "2026-12-19",
       "end_date": "2026-12-20",
       "source_url": "https://autodromovalledeitempli.com/events/we-can-race-10/var/ri-3.l-L1/",
-      "status": "confirmed"
-    },
-    {
-      "id": "triscina-final-cup-karting-sicilia-2026",
-      "marker": "Circuito Internazionale di Triscina",
-      "title": "Final Cup Karting Sicilia 2026",
-      "category": "kartodromo",
-      "location": "Triscina",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "source_url": "https://www.circuitotriscina.com/?1=calendario",
       "status": "confirmed"
     },
     {
@@ -352,6 +319,226 @@
       "start_date": "2026-12-20",
       "end_date": "2026-12-20",
       "source_url": "https://scuoladiguidasicura.it/products/20-dicembre-2026-sport-driving-experience-autodromo-valle-dei-templi",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-01-09",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-4h-2027-02-20",
+      "marker": "Karting Club Messina",
+      "title": "4H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-24h-2027",
+      "marker": "Karting Club Messina",
+      "title": "24H di Messina — Tappa WEK 2027",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
+      "source_url": "https://kartingclubmessina.com/24h-week-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-03-20",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-20",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-2h-2027-04-03",
+      "marker": "Karting Club Messina",
+      "title": "2H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-04-24",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-2h-2027-05-08",
+      "marker": "Karting Club Messina",
+      "title": "2H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-08",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-05-22",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-22",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-2h-2027-06-19",
+      "marker": "Karting Club Messina",
+      "title": "2H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-19",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "pergusa-campionato-italiano-prototipi-2027",
+      "marker": "Autodromo di Pergusa",
+      "title": "Campionato Italiano Prototipi",
+      "category": "autodromo",
+      "location": "Pergusa",
+      "start_date": "2027-07-16",
+      "end_date": "2027-07-18",
+      "source_url": "https://autodromopergusa.it/it-it/download/comunicato-stampa-n-1-490727-4-20022-389e18c506eb8b887ce734f1e6896e5c",
+      "status": "confirmed"
+    },
+    {
+      "id": "pergusa-legend-italian-cup-2027",
+      "marker": "Autodromo di Pergusa",
+      "title": "Legend Italian Cup",
+      "category": "autodromo",
+      "location": "Pergusa",
+      "start_date": "2027-07-16",
+      "end_date": "2027-07-18",
+      "source_url": "https://autodromopergusa.it/it-it/download/comunicato-stampa-n-1-490727-4-20022-389e18c506eb8b887ce734f1e6896e5c",
+      "status": "confirmed"
+    },
+    {
+      "id": "pergusa-predator-series-2027",
+      "marker": "Autodromo di Pergusa",
+      "title": "Predator Series",
+      "category": "autodromo",
+      "location": "Pergusa",
+      "start_date": "2027-07-16",
+      "end_date": "2027-07-18",
+      "source_url": "https://autodromopergusa.it/it-it/download/comunicato-stampa-n-1-490727-4-20022-389e18c506eb8b887ce734f1e6896e5c",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-07-17",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-07-17",
+      "end_date": "2027-07-17",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-2h-2027-10-09",
+      "marker": "Karting Club Messina",
+      "title": "2H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-09",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-25h-sicily-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "25H of Sicily",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-09",
+      "source_url": "https://www.circuitosolelunavittoria.it/full_calendar/2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-10-23",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-10-23",
+      "end_date": "2027-10-23",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-4h-2027-11-06",
+      "marker": "Karting Club Messina",
+      "title": "4H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-11-06",
+      "end_date": "2027-11-06",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-11-20",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-11-20",
+      "end_date": "2027-11-20",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-endurance-2h-2027-12-04",
+      "marker": "Karting Club Messina",
+      "title": "2H Endurance",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-12-04",
+      "end_date": "2027-12-04",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "karting-messina-sprint-2027-12-18",
+      "marker": "Karting Club Messina",
+      "title": "Sprint",
+      "category": "kartodromo",
+      "location": "Messina",
+      "start_date": "2027-12-18",
+      "end_date": "2027-12-18",
+      "source_url": "https://kartingclubmessina.com/calendario-2027/",
       "status": "confirmed"
     }
   ]
