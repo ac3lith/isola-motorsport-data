@@ -1,61 +1,6 @@
 {
-  "updated_at": "2026-11-25T16:42:49+01:00",
+  "updated_at": "2026-12-14T16:54:01+01:00",
   "meetups": [
-    {
-      "id": "tracce-normanne-castel-di-iudica-2026",
-      "title": "Tracce Normanne",
-      "location": "Castel di Iudica",
-      "province": "CT",
-      "organizer": "Normanni in 4WD",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "source_url": "https://www.fif4x4.it/raduni/tracce-normanne-2026",
-      "status": "confirmed"
-    },
-    {
-      "id": "babbo-natale-fiat-500-agrigento-2026",
-      "title": "9ª edizione Babbo Natale in 500 in visita all’Ospedale di Agrigento",
-      "location": "Agrigento",
-      "province": "AG",
-      "organizer": "Coordinamento Agrigento – Fiat 500 Club Italia",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "source_url": "https://www.500clubitalia.it/etn/9edizione-babbo-natale-in-500-in-visita-allospedale-di-agrigento/",
-      "status": "confirmed"
-    },
-    {
-      "id": "mud-experience-castel-di-iudica-2026",
-      "title": "Mud Experience 2026",
-      "location": "Castel di Iudica",
-      "province": "CT",
-      "organizer": "Ciclopi Catania Club 4x4",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "source_url": "https://www.fif4x4.it/raduni/mud-experience-2026-2026",
-      "status": "confirmed"
-    },
-    {
-      "id": "natale-fiat-500-san-giovanni-la-punta-2026",
-      "title": "19° Natale in Fiat 500 a San Giovanni La Punta",
-      "location": "San Giovanni La Punta",
-      "province": "CT",
-      "organizer": "Coordinamento Catania – Fiat 500 Club Italia",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "source_url": "https://www.500clubitalia.it/etn/19-natale-in-fiat-500-a-san-giovanni-la-punta/",
-      "status": "confirmed"
-    },
-    {
-      "id": "ruote-nella-storia-messina-2026",
-      "title": "Ruote nella Storia – Messina ieri e oggi",
-      "location": "Messina",
-      "province": "ME",
-      "organizer": "Automobile Club Messina",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "source_url": "https://messina.aci.it/Ruote-nella-Storia-2026-Messina-ieri-ed-oggi",
-      "status": "confirmed"
-    },
     {
       "id": "natale-in-fiat-500-giarre-2026",
       "title": "Natale in 500",
@@ -90,6 +35,17 @@
       "status": "confirmed"
     },
     {
+      "id": "babbo-natale-in-moto-sant-agata-li-battiati-2026",
+      "title": "19° Babbo Natale in moto",
+      "location": "Sant’Agata Li Battiati",
+      "province": "CT",
+      "organizer": "Amici Moto d’Epoca",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "source_url": "https://www.comune.sant-agata-li-battiati.ct.it/it/news/manifestazioni-natalizie-2026?type=1",
+      "status": "confirmed"
+    },
+    {
       "id": "motovacanza-milazzo-penisola-sole-2027",
       "title": "Motovacanza Nazionale “Milazzo, la Penisola del Sole”",
       "location": "Milazzo",
@@ -97,7 +53,7 @@
       "organizer": "Moto Club Del Tirreno",
       "start_date": "2027-04-24",
       "end_date": "2027-05-02",
-      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-7.pdf",
+      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-8.pdf",
       "status": "confirmed"
     },
     {
@@ -108,7 +64,7 @@
       "organizer": "Moto Club Centauromenium",
       "start_date": "2027-07-24",
       "end_date": "2027-07-25",
-      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-7.pdf",
+      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-8.pdf",
       "status": "confirmed"
     },
     {
@@ -119,7 +75,7 @@
       "organizer": "Moto Club Belpasso A.S.D.",
       "start_date": "2027-08-04",
       "end_date": "2027-08-08",
-      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-7.pdf",
+      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-8.pdf",
       "status": "confirmed"
     },
     {
@@ -130,7 +86,7 @@
       "organizer": "Moto Club Extreme Riders",
       "start_date": "2027-09-18",
       "end_date": "2027-09-19",
-      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-7.pdf",
+      "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-8.pdf",
       "status": "confirmed"
     }
   ]
