@@ -1,48 +1,37 @@
 {
-  "updated_at": "2026-12-14T16:57:09+01:00",
+  "updated_at": "2026-12-22T17:48:52+01:00",
   "meetups": [
     {
-      "id": "natale-in-fiat-500-giarre-2026",
-      "title": "Natale in 500",
-      "location": "Sant’Alfio",
-      "province": "CT",
-      "organizer": "Coordinamento Giarre–Acireale – Fiat 500 Club Italia",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "source_url": "https://www.500clubitalia.it/etn/natale-in-500-3/",
+      "id": "trinakria-treffen-godrano-2027",
+      "title": "8° Trinakria Treffen",
+      "location": "Godrano",
+      "province": "PA",
+      "organizer": "Associazione La Tana della Mussola",
+      "start_date": "2027-03-05",
+      "end_date": "2027-03-07",
+      "source_url": "https://www.facebook.com/events/vcq7-58-godrano-citt%C3%A0-metropolitana-di-palermo/trinakriatreffen-2027/",
       "status": "confirmed"
     },
     {
-      "id": "babbo-natale-in-500-avola-2026",
-      "title": "4° raduno Babbo Natale in 500 ad Avola",
-      "location": "Avola",
+      "id": "mini-day-taormina-2027",
+      "title": "Mini Day Taormina",
+      "location": "Taormina",
+      "province": "ME",
+      "organizer": "International Car Club Taormina",
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "source_url": "https://asifed.odoo.com/event/mini-day-taormina-5076/register",
+      "status": "confirmed"
+    },
+    {
+      "id": "ruote-nel-barocco-noto-2027",
+      "title": "Ruote nel Barocco",
+      "location": "Noto",
       "province": "SR",
-      "organizer": "Coordinamento Siracusa Sud - Fiat 500 Club Italia",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "source_url": "https://www.500clubitalia.it/etn/4-raduno-babbo-natale-in-500-ad-avola/",
-      "status": "confirmed"
-    },
-    {
-      "id": "akrai-over-the-top-palazzolo-acreide-2026",
-      "title": "4° Raduno Akrai Over the Top",
-      "location": "Palazzolo Acreide",
-      "province": "SR",
-      "organizer": "Akrai Over the Top",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "source_url": "https://www.fif4x4.it/raduni/40-raduno-akrai-over-the-top-2026",
-      "status": "confirmed"
-    },
-    {
-      "id": "babbo-natale-in-moto-sant-agata-li-battiati-2026",
-      "title": "19° Babbo Natale in moto",
-      "location": "Sant’Agata Li Battiati",
-      "province": "CT",
-      "organizer": "Amici Moto d’Epoca",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "source_url": "https://www.comune.sant-agata-li-battiati.ct.it/it/news/manifestazioni-natalizie-2026?type=1",
+      "organizer": "Automotostoriche Bagni della Porretta",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "source_url": "https://asifed.odoo.com/event/ruote-nel-barocco-4866/register",
       "status": "confirmed"
     },
     {
@@ -57,6 +46,39 @@
       "status": "confirmed"
     },
     {
+      "id": "rally-dei-castelli-calatabiano-2027",
+      "title": "Rally dei Castelli",
+      "location": "Calatabiano",
+      "province": "CT",
+      "organizer": "International Car Club Taormina",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-02",
+      "source_url": "https://asifed.odoo.com/event/rally-dei-castelli-5078/register",
+      "status": "confirmed"
+    },
+    {
+      "id": "agrigento-in-notturna-2027",
+      "title": "Agrigento in Notturna",
+      "location": "Agrigento",
+      "province": "AG",
+      "organizer": "Automotostoriche Bagni della Porretta",
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-30",
+      "source_url": "https://asifed.odoo.com/event/agrigento-in-notturna-4869/register",
+      "status": "confirmed"
+    },
+    {
+      "id": "giapponesi-in-piazza-grammichele-2027",
+      "title": "Giapponesi in Piazza",
+      "location": "Grammichele",
+      "province": "CT",
+      "organizer": "Automotostoriche Bagni della Porretta",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-13",
+      "source_url": "https://asifed.odoo.com/event/giapponesi-in-piazza-4873/register",
+      "status": "confirmed"
+    },
+    {
       "id": "madonna-centauro-sicilia-piedimonte-etneo-2027",
       "title": "Motoraduno Nazionale Selettiva “Madonna del Centauro di Sicilia”",
       "location": "Piedimonte Etneo",
@@ -65,6 +87,17 @@
       "start_date": "2027-07-24",
       "end_date": "2027-07-25",
       "source_url": "https://www.federmoto.it/wp-content/uploads/sites/2/2026/11/Calendario-Mototurismo-2027-8.pdf",
+      "status": "confirmed"
+    },
+    {
+      "id": "classiche-d-a-mare-marina-di-ragusa-2027",
+      "title": "Classiche d’A...mare",
+      "location": "Marina di Ragusa",
+      "province": "RG",
+      "organizer": "Automotostoriche Bagni della Porretta",
+      "start_date": "2027-07-31",
+      "end_date": "2027-08-01",
+      "source_url": "https://asifed.odoo.com/event/classiche-d-a-mare-4870/register",
       "status": "confirmed"
     },
     {
