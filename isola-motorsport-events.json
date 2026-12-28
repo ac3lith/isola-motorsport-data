@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:51:04+01:00",
+  "updated_at": "2026-12-28T11:56:37+01:00",
   "events": [
     {
       "id": "catania-etna-manual-2026-05-10",
@@ -135,6 +135,17 @@
       "status": "confirmed"
     },
     {
+      "id": "sole-luna-rotax-2-tempi-rental-round-1-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 1",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
+      "status": "confirmed"
+    },
+    {
       "id": "valle-templi-we-can-race-2027-02",
       "marker": "Autodromo Valle dei Templi",
       "title": "We Can Race",
@@ -168,6 +179,28 @@
       "status": "confirmed"
     },
     {
+      "id": "rally-caltanissetta-2027",
+      "marker": "Rally di Caltanissetta",
+      "title": "25° Rally di Caltanissetta",
+      "category": "rally",
+      "location": "Caltanissetta",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "source_url": "https://rallycaltanissetta.it/",
+      "status": "confirmed"
+    },
+    {
+      "id": "rally-caltanissetta-historic-2027",
+      "marker": "Rally di Caltanissetta",
+      "title": "11° Historic Rally di Caltanissetta",
+      "category": "rally",
+      "location": "Caltanissetta",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "source_url": "https://rallycaltanissetta.it/",
+      "status": "confirmed"
+    },
+    {
       "id": "karting-messina-endurance-24h-2027",
       "marker": "Karting Club Messina",
       "title": "24H di Messina — Tappa WEK 2027",
@@ -187,6 +220,17 @@
       "start_date": "2027-03-13",
       "end_date": "2027-03-14",
       "source_url": "https://wecanrace.it/calendario/",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-rotax-2-tempi-rental-round-2-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 2",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
       "status": "confirmed"
     },
     {
@@ -278,6 +322,17 @@
       "status": "confirmed"
     },
     {
+      "id": "sole-luna-rotax-2-tempi-rental-round-3-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 3",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-05-16",
+      "end_date": "2027-05-16",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
+      "status": "confirmed"
+    },
+    {
       "id": "triscina-campionato-italiano-aci-karting-2027",
       "marker": "Circuito Internazionale di Triscina",
       "title": "Campionato Italiano ACI Karting — 2° Round",
@@ -297,6 +352,17 @@
       "start_date": "2027-05-22",
       "end_date": "2027-05-22",
       "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "rally-nebrodi-2027",
+      "marker": "Rally dei Nebrodi",
+      "title": "27° Rally dei Nebrodi",
+      "category": "rally",
+      "location": "Sant'Angelo di Brolo",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-06",
+      "source_url": "https://www.rallydeinebrodi.com/",
       "status": "confirmed"
     },
     {
@@ -362,7 +428,7 @@
       "location": "Pergusa",
       "start_date": "2027-07-16",
       "end_date": "2027-07-18",
-      "source_url": "https://autodromopergusa.it/it-it/download/comunicato-stampa-n-1-490727-4-20022-389e18c506eb8b887ce734f1e6896e5c",
+      "source_url": "https://www.acisport.it/en/CISP/calendar-and-results/2027/8582/pergusa",
       "status": "confirmed"
     },
     {
@@ -396,6 +462,28 @@
       "start_date": "2027-07-17",
       "end_date": "2027-07-17",
       "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-rotax-2-tempi-rental-round-4-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 4",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-07-24",
+      "end_date": "2027-07-24",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-rotax-2-tempi-rental-round-5-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 5",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-28",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
       "status": "confirmed"
     },
     {
@@ -461,7 +549,7 @@
       "location": "Vittoria",
       "start_date": "2027-10-09",
       "end_date": "2027-10-09",
-      "source_url": "https://www.circuitosolelunavittoria.it/full_calendar/2026",
+      "source_url": "https://www.circuitosolelunavittoria.it/league_calendar/66",
       "status": "confirmed"
     },
     {
@@ -473,6 +561,28 @@
       "start_date": "2027-10-23",
       "end_date": "2027-10-23",
       "source_url": "https://kartingclubmessina.com/calendario-2027/",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-rotax-2-tempi-rental-round-6-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 6",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-10-23",
+      "end_date": "2027-10-23",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
+      "status": "confirmed"
+    },
+    {
+      "id": "pergusa-we-can-race-2027-10",
+      "marker": "Autodromo di Pergusa",
+      "title": "We Can Race",
+      "category": "autodromo",
+      "location": "Pergusa",
+      "start_date": "2027-10-23",
+      "end_date": "2027-10-24",
+      "source_url": "https://wecanrace.it/calendario/",
       "status": "confirmed"
     },
     {
@@ -506,6 +616,17 @@
       "start_date": "2027-11-13",
       "end_date": "2027-11-14",
       "source_url": "https://timeattacksicilia.it/about-us",
+      "status": "confirmed"
+    },
+    {
+      "id": "sole-luna-rotax-2-tempi-rental-round-7-2027",
+      "marker": "Circuito Internazionale Sole Luna",
+      "title": "Rotax 2 Tempi Rental — Gara 7",
+      "category": "kartodromo",
+      "location": "Vittoria",
+      "start_date": "2027-11-13",
+      "end_date": "2027-11-13",
+      "source_url": "https://www.ckc-racing.it/league_calendar/90",
       "status": "confirmed"
     },
     {
