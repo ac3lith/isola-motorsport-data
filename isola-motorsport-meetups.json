@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:48:52+01:00",
+  "updated_at": "2026-12-29T10:53:49+01:00",
   "meetups": [
     {
       "id": "trinakria-treffen-godrano-2027",
@@ -54,6 +54,17 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-02",
       "source_url": "https://asifed.odoo.com/event/rally-dei-castelli-5078/register",
+      "status": "confirmed"
+    },
+    {
+      "id": "bianchina-etna-taormina-giardini-naxos-2027",
+      "title": "La Bianchina tra l’Etna e Taormina",
+      "location": "Giardini Naxos",
+      "province": "ME",
+      "organizer": "Bianchina Club",
+      "start_date": "2027-05-14",
+      "end_date": "2027-05-16",
+      "source_url": "https://www.bianchinaclub.com/it/raduni/raduno-in-sicilia-2027/index.html",
       "status": "confirmed"
     },
     {
